@@ -114,7 +114,7 @@ Gouranga Halder
 
 B.Tech CSE (AI & ML) Student
 
-GitHub: gourang697
+GitHub: gouranga697
 
 🔗 Project Repository
 
