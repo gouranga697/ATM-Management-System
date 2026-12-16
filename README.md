@@ -118,6 +118,6 @@ GitHub: gourang697
 
 🔗 Project Repository
 
-ATM-Management-System – GitHub
+https://github.com/gouranga697/ATM-Management-System
 
 ⭐ If you find this project useful, feel free to explore the repository!
